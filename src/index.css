@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+:root {
+  --color-paper: #f5f5f4;
+  --color-ink: #0a0a0a;
+  --color-accent: #ff4e00;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Feature bubbles or buttons */
+.feature-bubble {
+  border-radius: 9999px;
+  background: white;
+  outline: 1px solid var(--color-ink);
+}
+
+.email-preview-content p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+.email-preview-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+.email-preview-content li {
+  margin-bottom: 0.5rem;
+}
+.email-preview-content strong {
+  font-weight: 600;
+  color: #111;
+}
+.email-preview-content a {
+  color: #2563eb;
+  text-decoration: underline;
+}
